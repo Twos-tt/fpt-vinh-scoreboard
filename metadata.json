@@ -1,0 +1,8 @@
+{
+  "name": "FPT Vinh Scoreboard",
+  "description": "Phần mềm quản lý điểm nề nếp, ghi nhận vi phạm thành tích và đánh giá học sinh theo tuần dành cho Trường TH, THCS và THPT FPT Vinh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
